@@ -38,6 +38,14 @@
       "source": "https://github.com/pixtur/tixl-examples-pixtur",
       "versions": [
         {
+          "version": "1.0.3",
+          "minTixlVersion": "4.4.0.17",
+          "url": "https://github.com/pixtur/tixl-examples-pixtur/releases/download/DemosByStill-v1.0.3/pixtur.DemosByStill.1.0.3.nupkg",
+          "size": 162776912,
+          "sha256": "47fe8a45594f3541a8fb47d0202db8a07a8afeb8e5559d5ff322efdac68e299b",
+          "published": "2026-11-30"
+        },
+        {
           "version": "1.0.2",
           "minTixlVersion": "4.4.0.17",
           "url": "https://github.com/pixtur/tixl-examples-pixtur/releases/download/DemosByStill-v1.0.2/pixtur.DemosByStill.1.0.2.nupkg",
