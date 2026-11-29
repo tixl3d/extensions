@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "extensions": [
+    {
+      "id": "pixtur.ExamplesByPixtur",
+      "title": "Examples by pixtur",
+      "description": "Demo scenes, VJ setups and research operators by pixtur. The VJ setups sync to Ableton Link when the AbletonLink extension is installed (Windows).",
+      "author": "pixtur",
+      "licence": "CC-BY-4.0",
+      "kind": "source",
+      "source": "https://github.com/pixtur/tixl-examples-pixtur",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "minTixlVersion": "4.4.0.16",
+          "url": "https://github.com/pixtur/tixl-examples-pixtur/releases/download/ExamplesByPixtur-v1.0.0/pixtur.ExamplesByPixtur.1.0.0.nupkg",
+          "size": 15443643,
+          "sha256": "94c6105e825d13c6ffca16bcb2308c15592973b55f25c309649b9473c1f6582c",
+          "published": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "pixtur.DemosByStill",
+      "title": "Demos by Still and WAKE",
+      "description": "Demoscene productions by Still and WAKE made with TiXL, with links to the releases.",
+      "author": "pixtur",
+      "licence": "CC-BY-2.5 AND CC-BY-4.0",
+      "kind": "source",
+      "source": "https://github.com/pixtur/tixl-examples-pixtur",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "minTixlVersion": "4.4.0.16",
+          "url": "https://github.com/pixtur/tixl-examples-pixtur/releases/download/DemosByStill-v1.0.0/pixtur.DemosByStill.1.0.0.nupkg",
+          "size": 162776914,
+          "sha256": "ddb59320e0a9ec468403378931cdbefa043a4892fd27e25915ae7ab4f723ceb5",
+          "published": "2026-11-29"
+        }
+      ]
+    }
+  ]
+}
